@@ -8,12 +8,12 @@ export const POLIS={
  miletus:{name:'Milet',clothColor:'#d1c2a6',capeColor:'#337b80',beltColor:'#67452b'},
  argos:{name:'Arg',clothColor:'#c9aa83',capeColor:'#884f73',beltColor:'#644632'},
 };
-export const defaults={sex:'male',polis:'athens',face:'Basis',skin:'#e3c4a4',hair:'short01',hairColor:'#4b392f',cloth:'short',clothColor:'#b9bca1',cape:'none',capeColor:'#546c91',beltColor:'#543726',sandal:'simple',armor:'none',helmet:'none',shield:'none',weapon:'none',accessory:'none'};
+export const defaults={sex:'male',polis:'athens',face:'Basis',skin:'#ecded0',hair:'short01',hairColor:'#4b392f',cloth:'short',clothColor:'#b9bca1',cape:'none',capeColor:'#546c91',beltColor:'#543726',sandal:'simple',armor:'none',helmet:'none',shield:'none',weapon:'none',accessory:'none'};
 export const CATEGORIES=[
  {key:'sex',nav:'Lik',title:'Odaberi lik',info:'Dva anatomska 3D modela. Sva oprema i izbor polisa dostupni su oboma.',options:[o('male','Muški lik','♂','Junak'),o('female','Ženski lik','♀','Junakinja')]},
  {key:'polis',nav:'Polis',title:'Odakle dolaziš?',info:'Odaberi svoj grčki polis. Boje su ilustrativne, a ne povijesno propisane uniforme.',options:[o('athens','Atena','🦉','Atika'),o('sparta','Sparta','Λ','Lakonija'),o('corinth','Korint','♞','Korintska prevlaka'),o('thebes','Teba','◈','Beotija'),o('miletus','Milet','≈','Jonija'),o('argos','Arg','☀','Peloponez')]},
  {key:'face',nav:'Lice',title:'Crte lica',info:'Prilagodi oblik lica. Približi kameru za detaljni pregled.',options:[o('Basis','Prirodno','◯'),o('Jaw','Šira čeljust','◉'),o('Nose','Izraženiji nos','◇'),o('Cheeks','Uže lice','⬭')]},
- {key:'skin',nav:'Koža',title:'Ten',info:'Odaberi nijansu kože.',options:[color('#ffffff','Svijetla'),color('#e3c4a4','Topla'),color('#c6a078','Maslinasta'),color('#9c7959','Tamna'),color('#77563b','Duboka')]},
+ {key:'skin',nav:'Koža',title:'Ten',info:'Odaberi nijansu kože.',options:[color('#ffffff','Svijetla'),color('#ecded0','Topla'),color('#c6a078','Maslinasta'),color('#9c7959','Tamna'),color('#77563b','Duboka')]},
  {key:'hair',nav:'Kosa',title:'Frizura',info:'Frizure su 3D modeli, a ne samo promjene boje.',options:[o('short01','Kratka kosa','≋'),o('short04','Kosa u stranu','≋'),o('braid01','Pletenica','♧'),o('ponytail01','Vezana kosa','♧')]},
  {key:'hairColor',nav:'Boja kose',title:'Boja kose',info:'Odaberi prirodnu nijansu kose.',options:[color('#322923','Crna'),color('#4b392f','Tamnosmeđa'),color('#826346','Smeđa'),color('#ba965e','Svijetlosmeđa'),color('#aa6449','Crvenkasta')]},
  {key:'cloth',nav:'Odjeća',title:'Hiton i putna odjeća',info:'Odaberi odjevni predmet nadahnut antičkim hitonom. Stilizirana rekonstrukcija, ne točna kopija nalaza.',options:[o('short','Kratki hiton','◫','Za kretanje'),o('long','Dugi hiton','▥','Duga naborana tkanina'),o('travel','Putni hiton','▤','Srednja duljina')]},
